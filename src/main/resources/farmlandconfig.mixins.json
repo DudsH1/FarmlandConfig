@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.farmlandconfig.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "FarmBlockAccessor",
+    "FarmBlockMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
