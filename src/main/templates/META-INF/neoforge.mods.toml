@@ -48,7 +48,7 @@ authors="DudsH"
 
 # The description text for the mod (multi line!) (#mandatory)
 description='''
-It handles hydration, drying, and conversion back into soil.
+Configurable farmland hydration, drying, decay, and trampling mechanics.
 '''
 
 # The [[mixins]] block allows you to declare your mixin config to FML so that it gets loaded.
