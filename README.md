@@ -22,10 +22,10 @@ You can edit the file using any text editor. Changes can be applied in-game usin
 ### Configuration Options
 
 | Option | Default | Description |
-
+|---|---:|---|
 | `allowWaterToMoisturize` | `false` | Allows nearby water to hydrate farmland. |
-| `wetDurationDays` | `1.0` | Time in game days for fully hydrated farmland to dry completely. |
-| `dryToDirtDays` | `0.5` | Time in game days for completely dry farmland to turn into dirt. |
+| `wetDurationDays` | `1.0` | Time for fully hydrated farmland to dry completely. |
+| `dryToDirtDays` | `0.5` | Time for completely dry farmland to turn into dirt. |
 | `allowTrampling` | `true` | Enables or disables farmland trampling. |
 | `featherFallingPreventsTrampling` | `true` | Prevents players wearing Feather Falling from trampling farmland. |
 
